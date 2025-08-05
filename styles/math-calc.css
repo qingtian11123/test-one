@@ -1,0 +1,10 @@
+.math-calc {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: 20px;
+  margin-top: 16px;
+}
+.math-calc text {
+  margin: 0 4px;
+} 

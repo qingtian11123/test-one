@@ -1,0 +1,126 @@
+/* 计算器基础样式 */
+.calculator-container {
+	background-color: #f0f0f0;
+	/* 浅灰色背景 */
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+/* 图标特定样式 */
+.btn .iconfont {
+	font-size: 30px;
+	/* 调整到合适大小 */
+	display: block;
+	/* 消除行内元素间隙 */
+	line-height: 1;
+	/* 去除默认行高影响 */
+}
+
+/* 状态栏样式 */
+.status-bar {
+	padding: 10rpx 20rpx;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.time {
+	font-size: 32rpx;
+}
+
+.status-icons {
+	display: flex;
+	gap: 15rpx;
+}
+
+.tab {
+	padding: 10rpx 30rpx;
+	font-size: 36rpx;
+}
+
+.tab.active {
+	color: #007AFF;
+	font-weight: bold;
+}
+
+.display {
+	height: 40%;
+	/* 固定高度 */
+	padding: 20rpx;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	/* 关键属性：内容靠底 */
+	text-align: right;
+}
+
+.formula {
+	font-size: 48rpx;
+	color: #666;
+	display: block;
+}
+
+.result {
+	font-size: 72rpx;
+	font-weight: bold;
+	display: block;
+	margin-top: 10rpx;
+}
+
+/* 按键区样式 */
+.keypad {
+	display: flex;
+	flex-direction: column;
+	padding: 20rpx;
+	gap: 8rpx;
+}
+
+.row {
+	display: flex;
+	justify-content: space-between;
+	gap: 20rpx;
+}
+
+.btn {
+	flex: auto;
+	height: 100rpx;
+	border-radius: 40rpx;
+	font-size: 50rpx;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border: none;
+}
+
+button::after {
+	border: none;
+}
+
+.number {
+	background-color: #fff;
+	color: #000;
+}
+
+.zero {
+	flex: 2;
+	padding-left: 50rpx;
+	justify-content: flex-start;
+}
+
+.operator {
+	background-color: #ff9500;
+	width: 120rpx;
+	color: white;
+}
+
+.function {
+	background-color: #a5a5a5;
+	color: #000;
+}
+
+.equal {
+	background-color: #ff9500;
+	color: white;
+}

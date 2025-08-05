@@ -1,0 +1,49 @@
+{
+	"pages": [
+		{
+			"path": "pages/addition/index",
+			"style": {
+				"navigationBarTitleText": "加减法演示"
+			}
+		},
+    {
+      "path": "pages/multiplication/index",
+      "style": {
+        "navigationBarTitleText": "乘法演示"
+      }
+    },
+    {
+      "path": "pages/division/index",
+      "style": {
+        "navigationBarTitleText": "除法演示"
+      }
+    }
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#999999",
+		"selectedColor": "#007aff",
+		"backgroundColor": "#ffffff",
+		"borderStyle": "black",
+		"list": [
+			{
+				"pagePath": "pages/addition/index",
+				"text": "加减法"
+			},
+			{
+				"pagePath": "pages/multiplication/index",
+				"text": "乘法"
+			},
+			{
+				"pagePath": "pages/division/index",
+				"text": "除法"
+			}
+		]
+	},
+	"uniIdRouter": {}
+}
